@@ -1,0 +1,27 @@
+    *.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+/docs/
+
+# 1. Cấu hình Firebase (Tuyệt đối không push file này github)
+app/google-services.json
+
+# 2. Các file chứng chỉ ký ứng dụng (Dùng cho Tuần 6 khi xuất file APK)
+*.jks
+*.keystore
+
+# 3. Các file cấu hình biến môi trường khác (nếu nhóm tự tạo thêm)
+*.env
